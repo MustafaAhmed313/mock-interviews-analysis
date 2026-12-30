@@ -1,4 +1,4 @@
-# Mock Interview Analyses
+# Mock Interviews Analysis
 
 This repository contains notes and analyses of mock technical interviews. Each interview write-up summarizes the role and level, the problem discussed, the candidate's approach, follow-up questions, and observations about the discussion and solution complexity.
 
